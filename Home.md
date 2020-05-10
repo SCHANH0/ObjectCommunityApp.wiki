@@ -1,1 +1,3 @@
-Welcome to the ObjectCommunityApp wiki!
+1. 앱 기획서
+2. 상세 계획서
+
